@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="Adapter/Adapter.csproj" Id="43009fc0-bd6b-4598-9fb2-5efb7875d93a" />
   <Project Path="ChainOfResponsibility/ChainOfResponsibility.csproj" Id="fc926d17-d5b0-43de-ab30-9aecb6a644ff" />
   <Project Path="ProxyPattern/ProxyPattern.csproj" Id="9ebdaa9d-42bf-4e63-9625-920af67cbfae" />
   <Project Path="Singleton/Singleton.csproj" Id="22ba91e1-4f6d-4909-87dd-97bd9e134b80" />
@@ -6,4 +7,5 @@
   <Project Path="StateSakizMachine/StateSakizMachine.csproj" Id="b978fde8-9ef7-4bca-802e-5e4819ac91f9" />
   <Project Path="Strategy/Strategy.csproj" />
   <Project Path="TemplateMethod/TemplateMethod.csproj" Id="03f2df3d-ac6e-4176-81d2-5823cce9be79" />
+  <Project Path="VisitorPattern/VisitorPattern.csproj" Id="df8d7990-88a9-49b0-a067-151b39435ef8" />
 </Solution>
