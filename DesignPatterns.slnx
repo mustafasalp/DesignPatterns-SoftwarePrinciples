@@ -1,6 +1,7 @@
 <Solution>
   <Project Path="Adapter/Adapter.csproj" Id="43009fc0-bd6b-4598-9fb2-5efb7875d93a" />
   <Project Path="ChainOfResponsibility/ChainOfResponsibility.csproj" Id="fc926d17-d5b0-43de-ab30-9aecb6a644ff" />
+  <Project Path="Command/Command.csproj" Id="39b838e8-a761-4826-b90a-073b54a1b603" />
   <Project Path="ProxyPattern/ProxyPattern.csproj" Id="9ebdaa9d-42bf-4e63-9625-920af67cbfae" />
   <Project Path="Singleton/Singleton.csproj" Id="22ba91e1-4f6d-4909-87dd-97bd9e134b80" />
   <Project Path="State/State.csproj" Id="73f5e251-879c-4cc0-98a7-d829414164b3" />
